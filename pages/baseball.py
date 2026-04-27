@@ -32,7 +32,6 @@ curr = st.session_state.baseball_curr
 q = baseball_quiz[curr]
 total = len(baseball_quiz)
 
-
 # 로그아웃 버튼
 L, R = st.columns([8, 2])
 with R:

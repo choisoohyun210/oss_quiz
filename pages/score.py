@@ -20,6 +20,7 @@ if not st.session_state.get("login", False):
     st.switch_page("pages/login.py")
     st.stop()
 
+# 문제 풀었는 지 확인
 if "baseball_answers" not in st.session_state:
     st.warning("아직 문제를 풀지 않았습니다.")
     st.switch_page("pages/baseball.py")
